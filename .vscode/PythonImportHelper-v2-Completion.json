@@ -1,0 +1,198 @@
+[
+    {
+        "label": "hashlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "hashlib",
+        "description": "hashlib",
+        "detail": "hashlib",
+        "documentation": {}
+    },
+    {
+        "label": "create_connection",
+        "importPath": "db_config",
+        "description": "db_config",
+        "isExtraImport": true,
+        "detail": "db_config",
+        "documentation": {}
+    },
+    {
+        "label": "execute_query",
+        "importPath": "db_config",
+        "description": "db_config",
+        "isExtraImport": true,
+        "detail": "db_config",
+        "documentation": {}
+    },
+    {
+        "label": "create_connection",
+        "importPath": "db_config",
+        "description": "db_config",
+        "isExtraImport": true,
+        "detail": "db_config",
+        "documentation": {}
+    },
+    {
+        "label": "execute_query",
+        "importPath": "db_config",
+        "description": "db_config",
+        "isExtraImport": true,
+        "detail": "db_config",
+        "documentation": {}
+    },
+    {
+        "label": "create_connection",
+        "importPath": "db_config",
+        "description": "db_config",
+        "isExtraImport": true,
+        "detail": "db_config",
+        "documentation": {}
+    },
+    {
+        "label": "execute_query",
+        "importPath": "db_config",
+        "description": "db_config",
+        "isExtraImport": true,
+        "detail": "db_config",
+        "documentation": {}
+    },
+    {
+        "label": "mysql.connector",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "mysql.connector",
+        "description": "mysql.connector",
+        "detail": "mysql.connector",
+        "documentation": {}
+    },
+    {
+        "label": "Error",
+        "importPath": "mysql.connector",
+        "description": "mysql.connector",
+        "isExtraImport": true,
+        "detail": "mysql.connector",
+        "documentation": {}
+    },
+    {
+        "label": "tkinter",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "ttk",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "messagebox",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "simpledialog",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "SecureParkApp",
+        "importPath": "secure_park",
+        "description": "secure_park",
+        "isExtraImport": true,
+        "detail": "secure_park",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "datetime",
+        "description": "datetime",
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "random",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "random",
+        "description": "random",
+        "detail": "random",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "setup_database",
+        "kind": 2,
+        "importPath": "bd_setup",
+        "description": "bd_setup",
+        "peekOfCode": "def setup_database():\n    \"\"\"Set up the MySQL database with all required tables\"\"\"\n    connection = create_connection()\n    if connection is None:\n        print(\"Error: Could not connect to the MySQL database\")\n        return False\n    # Create users table\n    create_users_table = \"\"\"\n    CREATE TABLE IF NOT EXISTS users (\n        id INT AUTO_INCREMENT PRIMARY KEY,",
+        "detail": "bd_setup",
+        "documentation": {}
+    },
+    {
+        "label": "create_connection",
+        "kind": 2,
+        "importPath": "db_config",
+        "description": "db_config",
+        "peekOfCode": "def create_connection():\n    try:\n        connection = mysql.connector.connect(\n            host='localhost',\n            database='secure_park',\n            user='root',\n            password=''\n        )\n        return connection\n    except Error as e:",
+        "detail": "db_config",
+        "documentation": {}
+    },
+    {
+        "label": "execute_query",
+        "kind": 2,
+        "importPath": "db_config",
+        "description": "db_config",
+        "peekOfCode": "def execute_query(connection, query, params=None):\n    try:\n        cursor = connection.cursor()\n        cursor.execute(query, params or ())\n        return cursor\n    except Error as e:\n        print(f\"Erreur d'exécution de la requête: {e}\")\n        return None",
+        "detail": "db_config",
+        "documentation": {}
+    },
+    {
+        "label": "setup_database",
+        "kind": 2,
+        "importPath": "db_setup",
+        "description": "db_setup",
+        "peekOfCode": "def setup_database():\n    \"\"\"Set up the MySQL database with all required tables\"\"\"\n    connection = create_connection()\n    if connection is None:\n        print(\"Error: Could not connect to the MySQL database\")\n        return False\n    # Create users table\n    create_users_table = \"\"\"\n    CREATE TABLE IF NOT EXISTS users (\n        id INT AUTO_INCREMENT PRIMARY KEY,",
+        "detail": "db_setup",
+        "documentation": {}
+    },
+    {
+        "label": "SecureParkApp",
+        "kind": 6,
+        "importPath": "secure_park",
+        "description": "secure_park",
+        "peekOfCode": "class SecureParkApp:\n    def __init__(self, root):\n        self.root = root\n        self.root.title(\"SECURE PARK\")\n        self.root.geometry(\"1000x600\")\n        self.root.configure(bg=\"#f0f0f0\")\n        self.current_user = None\n        self.current_user_type = None\n        self.connection = create_connection()\n        if not self.connection:",
+        "detail": "secure_park",
+        "documentation": {}
+    }
+]
